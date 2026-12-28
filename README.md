@@ -6,7 +6,7 @@ Our plugin supports from the most global to very local payment methods to suppor
 
 - **Credit and debit cards:** Visa, Mastercard, American Express, Carte Bancaire, Diners, JCB, Maestro, Union Pay International
 - **Mobile payment methods:** Alipay+, Apple Pay, Google Pay, WeChatPay
-- **Buy Now Pay Later:** Klarna, Oney 3x-4x, Oney Financement Long,
+- **Buy Now Pay Later:** Klarna, Oney 3x-4x, Oney 3x, Oney 4x, Oney Financement Long,
 - **Alternative payment methods:** iDEAL, Bancontact, PayPal, Bizum, Cpay, Multibanco, Przelewy24, Twint, EPS, Bank Transfer by Cawl
 - **Giftcards:** Intersolve gift cards, OneyBrandedGiftCard, Illicado, Giftcard Limonetik
 
@@ -102,6 +102,13 @@ bin/magento setup:static-content:deploy
 ``````
 
 ### Change log:
+
+### 1.1.51
+- Added: BLIK payment method
+- Changed: Update the Chèque Vacances Connect payment method and its management
+- Changed: Add split between Oney 3x4x and Oney3x & Oney4x
+- Changed: Rebrand module labels and descriptions
+- Fixed: Update FR translations
 
 ### 1.1.50
 - Added: MB Way payment method
